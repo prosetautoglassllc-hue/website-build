@@ -1,0 +1,1172 @@
+{
+  "workflow_name": "Proset - Lead Intake v3 STAGING",
+  "workflow_id_placeholder": "<STAGING_CLONE_WORKFLOW_ID>",
+  "parent_workflow_name": "(cloned from Live WF1 — Lead Intake)",
+  "parent_workflow_id_placeholder": "<LIVE_WF1_WORKFLOW_ID>",
+  "note": "Sanitized topology export. Node positions, parameter values, jsCode bodies, and credential references have been stripped. Use this as a structural reference; the source-of-truth lives in n8n.",
+  "active": true,
+  "node_count": 102,
+  "nodes": [
+    {
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "id_placeholder": "<NODE_ID:Webhook>"
+    },
+    {
+      "name": "Append or update row in sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "id_placeholder": "<NODE_ID:Append_or_update_row_in_sheet>"
+    },
+    {
+      "name": "map to sheets field",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "id_placeholder": "<NODE_ID:map_to_sheets_field>"
+    },
+    {
+      "name": "Code in JavaScript",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Code_in_JavaScript>"
+    },
+    {
+      "name": "Customer Quote Email",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Customer_Quote_Email>"
+    },
+    {
+      "name": "Parse Glass Data",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Parse_Glass_Data>"
+    },
+    {
+      "name": "GPM Decode VIN",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "id_placeholder": "<NODE_ID:GPM_Decode_VIN>"
+    },
+    {
+      "name": "Vendor Price Lookup",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "id_placeholder": "<NODE_ID:Vendor_Price_Lookup>"
+    },
+    {
+      "name": "Merge Vendor Prices",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Merge_Vendor_Prices>"
+    },
+    {
+      "name": "Has VIN?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Has_VIN_>"
+    },
+    {
+      "name": "No VIN Vendor Candidates",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "id_placeholder": "<NODE_ID:No_VIN_Vendor_Candidates>"
+    },
+    {
+      "name": "Parse No VIN Candidates",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Parse_No_VIN_Candidates>"
+    },
+    {
+      "name": "VIN Ready?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:VIN_Ready_>"
+    },
+    {
+      "name": "Wait for Decode",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1,
+      "id_placeholder": "<NODE_ID:Wait_for_Decode>"
+    },
+    {
+      "name": "Retry Decode",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "id_placeholder": "<NODE_ID:Retry_Decode>"
+    },
+    {
+      "name": "Retry VIN Ready?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Retry_VIN_Ready_>"
+    },
+    {
+      "name": "Vehicle Label Fallback",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Vehicle_Label_Fallback>"
+    },
+    {
+      "name": "Build Contact Context",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Build_Contact_Context>"
+    },
+    {
+      "name": "Lookup Dedupe Row",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "id_placeholder": "<NODE_ID:Lookup_Dedupe_Row>"
+    },
+    {
+      "name": "Dedupe Check (14d Sheet)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Dedupe_Check__14d_Sheet_>"
+    },
+    {
+      "name": "Duplicate blocked?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Duplicate_blocked_>"
+    },
+    {
+      "name": "Email Duplicate Blocked",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Email_Duplicate_Blocked>"
+    },
+    {
+      "name": "Set Status Duplicate",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "id_placeholder": "<NODE_ID:Set_Status_Duplicate>"
+    },
+    {
+      "name": "Preferred Contact Text?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Preferred_Contact_Text_>"
+    },
+    {
+      "name": "Manual SMS Email to CSR",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Manual_SMS_Email_to_CSR>"
+    },
+    {
+      "name": "Set Status Text",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "id_placeholder": "<NODE_ID:Set_Status_Text>"
+    },
+    {
+      "name": "Preferred Contact Phone?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Preferred_Contact_Phone_>"
+    },
+    {
+      "name": "Call Task Email to CSR",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Call_Task_Email_to_CSR>"
+    },
+    {
+      "name": "Set Status Phone",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "id_placeholder": "<NODE_ID:Set_Status_Phone>"
+    },
+    {
+      "name": "Set Status Email",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "id_placeholder": "<NODE_ID:Set_Status_Email>"
+    },
+    {
+      "name": "Set Status Awaiting Manual Quote",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "id_placeholder": "<NODE_ID:Set_Status_Awaiting_Manual_Quote>"
+    },
+    {
+      "name": "Prepare CSR Email Context",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Prepare_CSR_Email_Context>"
+    },
+    {
+      "name": "CSR Pricing Ready Email",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "id_placeholder": "<NODE_ID:CSR_Pricing_Ready_Email>"
+    },
+    {
+      "name": "Restore Lead Data",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Restore_Lead_Data>"
+    },
+    {
+      "name": "Glass Cache Lookup",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Glass_Cache_Lookup>"
+    },
+    {
+      "name": "Glass Cache Hit?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Glass_Cache_Hit_>"
+    },
+    {
+      "name": "Store Glass Cache",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Store_Glass_Cache>"
+    },
+    {
+      "name": "Prune Lead Sheet Payload",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Prune_Lead_Sheet_Payload>"
+    },
+    {
+      "name": "No VIN Candidates Found?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:No_VIN_Candidates_Found_>"
+    },
+    {
+      "name": "No VIN Vendor Candidates Fallback",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "id_placeholder": "<NODE_ID:No_VIN_Vendor_Candidates_Fallback>"
+    },
+    {
+      "name": "Need Historical YMM Fallback?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Need_Historical_YMM_Fallback_>"
+    },
+    {
+      "name": "Lookup Historical Leads (YMM)",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "id_placeholder": "<NODE_ID:Lookup_Historical_Leads__YMM_>"
+    },
+    {
+      "name": "Build Historical Parts Fallback",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Build_Historical_Parts_Fallback>"
+    },
+    {
+      "name": "VIN DB Lookup (Sheet)",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "id_placeholder": "<NODE_ID:VIN_DB_Lookup__Sheet_>"
+    },
+    {
+      "name": "Build VIN DB Candidate",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Build_VIN_DB_Candidate>"
+    },
+    {
+      "name": "VIN DB Hit?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:VIN_DB_Hit_>"
+    },
+    {
+      "name": "VIN Vehicle Label Missing?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:VIN_Vehicle_Label_Missing_>"
+    },
+    {
+      "name": "Decode VIN Label (NHTSA)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "id_placeholder": "<NODE_ID:Decode_VIN_Label__NHTSA_>"
+    },
+    {
+      "name": "Apply VIN Label",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Apply_VIN_Label>"
+    },
+    {
+      "name": "Insurance Payment?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Insurance_Payment_>"
+    },
+    {
+      "name": "Build Insurance Provider Context",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Build_Insurance_Provider_Context>"
+    },
+    {
+      "name": "Email Insurance Claim Steps",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Email_Insurance_Claim_Steps>"
+    },
+    {
+      "name": "Set Insurance Instructions Sent",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "id_placeholder": "<NODE_ID:Set_Insurance_Instructions_Sent>"
+    },
+    {
+      "name": "Insurance VIN Missing? (Early)",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Insurance_VIN_Missing___Early_>"
+    },
+    {
+      "name": "Insurance VIN Missing Email to CSR",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Insurance_VIN_Missing_Email_to_CSR>"
+    },
+    {
+      "name": "Set Status Insurance VIN Missing",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "id_placeholder": "<NODE_ID:Set_Status_Insurance_VIN_Missing>"
+    },
+    {
+      "name": "Insurance VIN Present?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Insurance_VIN_Present_>"
+    },
+    {
+      "name": "Insurance Approval Needed Email",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Insurance_Approval_Needed_Email>"
+    },
+    {
+      "name": "Set Status Insurance Pending Approval",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "id_placeholder": "<NODE_ID:Set_Status_Insurance_Pending_Approval>"
+    },
+    {
+      "name": "Webhook Insurance Claim Approve",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "id_placeholder": "<NODE_ID:Webhook_Insurance_Claim_Approve>"
+    },
+    {
+      "name": "Normalize Insurance Approval Query",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Normalize_Insurance_Approval_Query>"
+    },
+    {
+      "name": "Insurance Approval Lead ID Present?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Insurance_Approval_Lead_ID_Present_>"
+    },
+    {
+      "name": "Lookup Lead by ID (Insurance Approve)",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "id_placeholder": "<NODE_ID:Lookup_Lead_by_ID__Insurance_Approve_>"
+    },
+    {
+      "name": "Insurance Lead Found?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Insurance_Lead_Found_>"
+    },
+    {
+      "name": "Prepare Insurance Approval Context",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Prepare_Insurance_Approval_Context>"
+    },
+    {
+      "name": "Build Insurance Provider Context (Approval)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Build_Insurance_Provider_Context__Approval_>"
+    },
+    {
+      "name": "Insurance Approval Sent to CSR",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Insurance_Approval_Sent_to_CSR>"
+    },
+    {
+      "name": "Respond Insurance Approve Success",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.3,
+      "id_placeholder": "<NODE_ID:Respond_Insurance_Approve_Success>"
+    },
+    {
+      "name": "Respond Insurance Approve Error",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.3,
+      "id_placeholder": "<NODE_ID:Respond_Insurance_Approve_Error>"
+    },
+    {
+      "name": "Lookup Lead by Legacy Lead ID (Insurance Approve)",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "id_placeholder": "<NODE_ID:Lookup_Lead_by_Legacy_Lead_ID__Insurance_Approve_>"
+    },
+    {
+      "name": "Legacy Insurance Lead Found?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Legacy_Insurance_Lead_Found_>"
+    },
+    {
+      "name": "Lookup Lead by Dedupe Key (Insurance Approve)",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "id_placeholder": "<NODE_ID:Lookup_Lead_by_Dedupe_Key__Insurance_Approve_>"
+    },
+    {
+      "name": "Insurance Lead Found by Dedupe?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Insurance_Lead_Found_by_Dedupe_>"
+    },
+    {
+      "name": "Restore Insurance Pending Lead Data",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Restore_Insurance_Pending_Lead_Data>"
+    },
+    {
+      "name": "Restore Insurance Approval Lead Data",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Restore_Insurance_Approval_Lead_Data>"
+    },
+    {
+      "name": "Restore Insurance VIN Missing Lead Data",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Restore_Insurance_VIN_Missing_Lead_Data>"
+    },
+    {
+      "name": "Chip Repair Fast Path?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Chip_Repair_Fast_Path_>"
+    },
+    {
+      "name": "Restore Manual SMS Lead Data",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Restore_Manual_SMS_Lead_Data>"
+    },
+    {
+      "name": "Restore Call Task Lead Data",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Restore_Call_Task_Lead_Data>"
+    },
+    {
+      "name": "Restore Customer Quote Lead Data",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Restore_Customer_Quote_Lead_Data>"
+    },
+    {
+      "name": "Send Twilio SMS (Chip Repair)",
+      "type": "n8n-nodes-base.twilio",
+      "typeVersion": 1,
+      "id_placeholder": "<NODE_ID:Send_Twilio_SMS__Chip_Repair_>"
+    },
+    {
+      "name": "Chip Twilio Sent?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Chip_Twilio_Sent_>"
+    },
+    {
+      "name": "Restore Chip Twilio Lead Data",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Restore_Chip_Twilio_Lead_Data>"
+    },
+    {
+      "name": "Set Status Text Twilio",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "id_placeholder": "<NODE_ID:Set_Status_Text_Twilio>"
+    },
+    {
+      "name": "Chip Repair CSR Email",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "id_placeholder": "<NODE_ID:Chip_Repair_CSR_Email>"
+    },
+    {
+      "name": "Load Sheet Price Cache",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "id_placeholder": "<NODE_ID:Load_Sheet_Price_Cache>"
+    },
+    {
+      "name": "Sheet Cache Result",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Sheet_Cache_Result>"
+    },
+    {
+      "name": "Sheet Cache Hit?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Sheet_Cache_Hit_>"
+    },
+    {
+      "name": "Sheet Cache Has NAGS?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Sheet_Cache_Has_NAGS_>"
+    },
+    {
+      "name": "Upsert Sheet Price Cache",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "id_placeholder": "<NODE_ID:Upsert_Sheet_Price_Cache>"
+    },
+    {
+      "name": "Prep All Cache Rows",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Prep_All_Cache_Rows>"
+    },
+    {
+      "name": "Gate Ack SMS",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Gate_Ack_SMS>"
+    },
+    {
+      "name": "Send Customer Ack SMS",
+      "type": "n8n-nodes-base.twilio",
+      "typeVersion": 1,
+      "id_placeholder": "<NODE_ID:Send_Customer_Ack_SMS>"
+    },
+    {
+      "name": "Schema Detect",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Schema_Detect>"
+    },
+    {
+      "name": "Schema Router",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "id_placeholder": "<NODE_ID:Schema_Router>"
+    },
+    {
+      "name": "Fleet - Append to Sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "id_placeholder": "<NODE_ID:Fleet___Append_to_Sheet>"
+    },
+    {
+      "name": "Fleet - Notify CSR",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "id_placeholder": "<NODE_ID:Fleet___Notify_CSR>"
+    },
+    {
+      "name": "Fleet - Respond",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.3,
+      "id_placeholder": "<NODE_ID:Fleet___Respond>"
+    },
+    {
+      "name": "Flatten v3 → WF1 contract",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Flatten_v3___WF1_contract>"
+    },
+    {
+      "name": "Respond v3 (received)",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.3,
+      "id_placeholder": "<NODE_ID:Respond_v3__received_>"
+    },
+    {
+      "name": "Respond v2 (received)",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.3,
+      "id_placeholder": "<NODE_ID:Respond_v2__received_>"
+    },
+    {
+      "name": "Gate Chip Repair SMS",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "id_placeholder": "<NODE_ID:Gate_Chip_Repair_SMS>"
+    }
+  ],
+  "connections_summary": {
+    "Webhook": [
+      [
+        "Schema Detect"
+      ]
+    ],
+    "map to sheets field": [
+      [
+        "Prune Lead Sheet Payload"
+      ]
+    ],
+    "Code in JavaScript": [
+      [
+        "Insurance VIN Missing? (Early)"
+      ]
+    ],
+    "Append or update row in sheet": [
+      []
+    ],
+    "Parse Glass Data": [
+      [
+        "Vendor Price Lookup"
+      ]
+    ],
+    "GPM Decode VIN": [
+      [
+        "Parse Glass Data"
+      ]
+    ],
+    "Vendor Price Lookup": [
+      [
+        "Merge Vendor Prices"
+      ]
+    ],
+    "Merge Vendor Prices": [
+      [
+        "Store Glass Cache"
+      ]
+    ],
+    "Has VIN?": [
+      [
+        "VIN DB Lookup (Sheet)"
+      ],
+      [
+        "No VIN Vendor Candidates"
+      ]
+    ],
+    "No VIN Vendor Candidates": [
+      [
+        "No VIN Candidates Found?"
+      ]
+    ],
+    "Parse No VIN Candidates": [
+      [
+        "Need Historical YMM Fallback?"
+      ]
+    ],
+    "VIN Ready?": [
+      [
+        "Parse Glass Data"
+      ],
+      [
+        "Wait for Decode"
+      ]
+    ],
+    "Wait for Decode": [
+      [
+        "Retry Decode"
+      ]
+    ],
+    "Retry Decode": [
+      [
+        "Retry VIN Ready?"
+      ]
+    ],
+    "Retry VIN Ready?": [
+      [
+        "Parse Glass Data"
+      ],
+      [
+        "Vehicle Label Fallback"
+      ]
+    ],
+    "Vehicle Label Fallback": [
+      [
+        "Parse Glass Data"
+      ]
+    ],
+    "Build Contact Context": [
+      [
+        "Lookup Dedupe Row"
+      ]
+    ],
+    "Lookup Dedupe Row": [
+      [
+        "Dedupe Check (14d Sheet)"
+      ]
+    ],
+    "Dedupe Check (14d Sheet)": [
+      [
+        "Duplicate blocked?"
+      ]
+    ],
+    "Duplicate blocked?": [
+      [
+        "Email Duplicate Blocked"
+      ],
+      [
+        "Set Status Awaiting Manual Quote"
+      ]
+    ],
+    "Email Duplicate Blocked": [
+      [
+        "Set Status Duplicate"
+      ]
+    ],
+    "Set Status Duplicate": [
+      [
+        "map to sheets field"
+      ]
+    ],
+    "Preferred Contact Text?": [
+      [
+        "Gate Chip Repair SMS"
+      ],
+      [
+        "Preferred Contact Phone?"
+      ]
+    ],
+    "Manual SMS Email to CSR": [
+      [
+        "Restore Manual SMS Lead Data"
+      ]
+    ],
+    "Set Status Text": [
+      [
+        "map to sheets field"
+      ]
+    ],
+    "Preferred Contact Phone?": [
+      [
+        "Call Task Email to CSR"
+      ],
+      [
+        "Customer Quote Email"
+      ]
+    ],
+    "Call Task Email to CSR": [
+      [
+        "Restore Call Task Lead Data"
+      ]
+    ],
+    "Set Status Phone": [
+      [
+        "map to sheets field"
+      ]
+    ],
+    "Customer Quote Email": [
+      [
+        "Restore Customer Quote Lead Data"
+      ]
+    ],
+    "Set Status Email": [
+      [
+        "map to sheets field"
+      ]
+    ],
+    "Set Status Awaiting Manual Quote": [
+      [
+        "Insurance Payment?",
+        "Gate Ack SMS"
+      ]
+    ],
+    "Prepare CSR Email Context": [
+      [
+        "CSR Pricing Ready Email"
+      ]
+    ],
+    "CSR Pricing Ready Email": [
+      [
+        "Restore Lead Data"
+      ]
+    ],
+    "Restore Lead Data": [
+      [
+        "map to sheets field"
+      ]
+    ],
+    "Glass Cache Lookup": [
+      [
+        "Glass Cache Hit?"
+      ]
+    ],
+    "Glass Cache Hit?": [
+      [
+        "Build Contact Context"
+      ],
+      [
+        "Load Sheet Price Cache"
+      ]
+    ],
+    "Store Glass Cache": [
+      [
+        "Build Contact Context",
+        "Sheet Cache Has NAGS?"
+      ]
+    ],
+    "Prune Lead Sheet Payload": [
+      [
+        "Append or update row in sheet"
+      ]
+    ],
+    "No VIN Candidates Found?": [
+      [
+        "Parse No VIN Candidates"
+      ],
+      [
+        "No VIN Vendor Candidates Fallback"
+      ]
+    ],
+    "No VIN Vendor Candidates Fallback": [
+      [
+        "Parse No VIN Candidates"
+      ]
+    ],
+    "Need Historical YMM Fallback?": [
+      [
+        "Lookup Historical Leads (YMM)"
+      ],
+      [
+        "Store Glass Cache"
+      ]
+    ],
+    "Lookup Historical Leads (YMM)": [
+      [
+        "Build Historical Parts Fallback"
+      ]
+    ],
+    "Build Historical Parts Fallback": [
+      [
+        "Store Glass Cache"
+      ]
+    ],
+    "VIN DB Lookup (Sheet)": [
+      [
+        "Build VIN DB Candidate"
+      ]
+    ],
+    "Build VIN DB Candidate": [
+      [
+        "VIN DB Hit?"
+      ]
+    ],
+    "VIN DB Hit?": [
+      [
+        "VIN Vehicle Label Missing?"
+      ],
+      [
+        "GPM Decode VIN"
+      ]
+    ],
+    "VIN Vehicle Label Missing?": [
+      [
+        "Decode VIN Label (NHTSA)"
+      ],
+      [
+        "Store Glass Cache"
+      ]
+    ],
+    "Decode VIN Label (NHTSA)": [
+      [
+        "Apply VIN Label"
+      ]
+    ],
+    "Apply VIN Label": [
+      [
+        "Store Glass Cache"
+      ]
+    ],
+    "Insurance Payment?": [
+      [
+        "Build Insurance Provider Context"
+      ],
+      [
+        "Chip Repair Fast Path?"
+      ]
+    ],
+    "Build Insurance Provider Context": [
+      [
+        "Insurance VIN Present?"
+      ]
+    ],
+    "Email Insurance Claim Steps": [
+      [
+        "Restore Insurance Approval Lead Data"
+      ]
+    ],
+    "Set Insurance Instructions Sent": [
+      [
+        "map to sheets field",
+        "Insurance Approval Sent to CSR",
+        "Respond Insurance Approve Success"
+      ]
+    ],
+    "Insurance VIN Missing? (Early)": [
+      [
+        "Insurance VIN Missing Email to CSR"
+      ],
+      [
+        "Glass Cache Lookup"
+      ]
+    ],
+    "Insurance VIN Missing Email to CSR": [
+      [
+        "Restore Insurance VIN Missing Lead Data"
+      ]
+    ],
+    "Set Status Insurance VIN Missing": [
+      [
+        "map to sheets field"
+      ]
+    ],
+    "Insurance VIN Present?": [
+      [
+        "Insurance Approval Needed Email"
+      ],
+      [
+        "Insurance VIN Missing Email to CSR"
+      ]
+    ],
+    "Insurance Approval Needed Email": [
+      [
+        "Restore Insurance Pending Lead Data"
+      ]
+    ],
+    "Set Status Insurance Pending Approval": [
+      [
+        "map to sheets field"
+      ]
+    ],
+    "Webhook Insurance Claim Approve": [
+      [
+        "Normalize Insurance Approval Query"
+      ]
+    ],
+    "Normalize Insurance Approval Query": [
+      [
+        "Insurance Approval Lead ID Present?"
+      ]
+    ],
+    "Insurance Approval Lead ID Present?": [
+      [
+        "Lookup Lead by ID (Insurance Approve)"
+      ],
+      [
+        "Respond Insurance Approve Error"
+      ]
+    ],
+    "Lookup Lead by ID (Insurance Approve)": [
+      [
+        "Insurance Lead Found?"
+      ]
+    ],
+    "Insurance Lead Found?": [
+      [
+        "Prepare Insurance Approval Context"
+      ],
+      [
+        "Lookup Lead by Dedupe Key (Insurance Approve)"
+      ]
+    ],
+    "Prepare Insurance Approval Context": [
+      [
+        "Build Insurance Provider Context (Approval)"
+      ]
+    ],
+    "Build Insurance Provider Context (Approval)": [
+      [
+        "Email Insurance Claim Steps"
+      ]
+    ],
+    "Lookup Lead by Legacy Lead ID (Insurance Approve)": [
+      [
+        "Legacy Insurance Lead Found?"
+      ]
+    ],
+    "Legacy Insurance Lead Found?": [
+      [
+        "Prepare Insurance Approval Context"
+      ],
+      [
+        "Respond Insurance Approve Error"
+      ]
+    ],
+    "Lookup Lead by Dedupe Key (Insurance Approve)": [
+      [
+        "Insurance Lead Found by Dedupe?"
+      ]
+    ],
+    "Insurance Lead Found by Dedupe?": [
+      [
+        "Prepare Insurance Approval Context"
+      ],
+      [
+        "Lookup Lead by Legacy Lead ID (Insurance Approve)"
+      ]
+    ],
+    "Restore Insurance Pending Lead Data": [
+      [
+        "Set Status Insurance Pending Approval"
+      ]
+    ],
+    "Restore Insurance Approval Lead Data": [
+      [
+        "Set Insurance Instructions Sent"
+      ]
+    ],
+    "Restore Insurance VIN Missing Lead Data": [
+      [
+        "Set Status Insurance VIN Missing"
+      ]
+    ],
+    "Chip Repair Fast Path?": [
+      [
+        "Preferred Contact Text?"
+      ],
+      [
+        "Prepare CSR Email Context"
+      ]
+    ],
+    "Restore Manual SMS Lead Data": [
+      [
+        "Set Status Text"
+      ]
+    ],
+    "Restore Call Task Lead Data": [
+      [
+        "Set Status Phone"
+      ]
+    ],
+    "Restore Customer Quote Lead Data": [
+      [
+        "Set Status Email"
+      ]
+    ],
+    "Send Twilio SMS (Chip Repair)": [
+      [
+        "Chip Twilio Sent?"
+      ]
+    ],
+    "Chip Twilio Sent?": [
+      [
+        "Restore Chip Twilio Lead Data"
+      ],
+      [
+        "Manual SMS Email to CSR"
+      ]
+    ],
+    "Restore Chip Twilio Lead Data": [
+      [
+        "Set Status Text Twilio"
+      ]
+    ],
+    "Set Status Text Twilio": [
+      [
+        "map to sheets field",
+        "Chip Repair CSR Email"
+      ]
+    ],
+    "Load Sheet Price Cache": [
+      [
+        "Sheet Cache Result"
+      ]
+    ],
+    "Sheet Cache Result": [
+      [
+        "Sheet Cache Hit?"
+      ]
+    ],
+    "Sheet Cache Hit?": [
+      [
+        "Build Contact Context"
+      ],
+      [
+        "Has VIN?"
+      ]
+    ],
+    "Sheet Cache Has NAGS?": [
+      [
+        "Prep All Cache Rows"
+      ]
+    ],
+    "Prep All Cache Rows": [
+      [
+        "Upsert Sheet Price Cache"
+      ]
+    ],
+    "Gate Ack SMS": [
+      [
+        "Send Customer Ack SMS"
+      ]
+    ],
+    "Schema Detect": [
+      [
+        "Schema Router"
+      ]
+    ],
+    "Schema Router": [
+      [
+        "Fleet - Append to Sheet"
+      ],
+      [
+        "Respond v3 (received)"
+      ],
+      [
+        "Respond v2 (received)"
+      ]
+    ],
+    "Fleet - Append to Sheet": [
+      [
+        "Fleet - Notify CSR"
+      ]
+    ],
+    "Fleet - Notify CSR": [
+      [
+        "Fleet - Respond"
+      ]
+    ],
+    "Flatten v3 → WF1 contract": [
+      [
+        "Code in JavaScript"
+      ]
+    ],
+    "Respond v3 (received)": [
+      [
+        "Flatten v3 → WF1 contract"
+      ]
+    ],
+    "Respond v2 (received)": [
+      [
+        "Code in JavaScript"
+      ]
+    ],
+    "Gate Chip Repair SMS": [
+      [
+        "Send Twilio SMS (Chip Repair)"
+      ]
+    ]
+  }
+}

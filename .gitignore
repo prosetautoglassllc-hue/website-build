@@ -1,0 +1,143 @@
+# ─── Secrets / credentials ─────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+credentials/
+secrets/
+tokens/
+oauth/
+*-credentials*.json
+!*-credentials.example.json
+*-token*.json
+!*-token.example.json
+*-cookies*
+google-service-account*.json
+!google-service-account.example.json
+twilio-secrets*.json
+!twilio.example.json
+square-secrets*.json
+!square.example.json
+n8n-credentials*.json
+!n8n-credentials.example.json
+.npmrc
+.netrc
+
+# ─── n8n workflow exports (may carry credential ids / tokens) ──────────────
+n8n/.n8n/
+**/n8n-workflow-templates/wf1-original.json
+**/n8n-workflow-templates/wf1-staging-overlay.json
+**/n8n-workflow-templates/*-backup-pre-*.json
+**/n8n-workflow-templates/staging-backup-*.json
+# Sanitized exports live under automation/n8n/exports-sanitized/
+
+# ─── Customer / lead data ──────────────────────────────────────────────────
+database-dumps/
+db-dumps/
+customer-data/
+lead-exports/
+test-records-export*.json
+TEST_RECORD_INVENTORY*.csv
+cleanup-qf3-test-records.log
+*-cleanup.log
+verify-flq1-*.log
+uat-qf3-*-results.json
+uat-v32-output.log
+uat-v33-regression.log
+*-leads.csv
+*-leads.json
+master-leads*.csv
+
+# ─── Build / cache / temp ──────────────────────────────────────────────────
+node_modules/
+vendor/
+dist/
+build/
+.cache/
+.local/
+.next/
+.nuxt/
+.parcel-cache/
+.eslintcache
+.turbo/
+out/
+
+# ─── Logs ──────────────────────────────────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+yarn-error.log
+pnpm-debug.log
+
+# ─── Backups / archives ────────────────────────────────────────────────────
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.bak
+*.backup
+*.bak.*
+backups/
+**/backup/
+**/backups/
+
+# ─── WordPress / LocalWP ───────────────────────────────────────────────────
+wp-config.php
+wp-config-*.php
+wp-content/uploads/quote/cards/    # asset deploy target — source lives in website/quote-form/assets/
+LocalWP/
+**/Local Sites/
+*.sql
+*.sql.gz
+mysqldump*.sql
+.htaccess.local
+.user.ini
+
+# ─── Editor / IDE ──────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Browser automation artifacts ──────────────────────────────────────────
+playwright-report/
+test-results/
+**/portal-screenshots/
+**/safelite-audit-output/
+**/quote-deep-audit-output/
+**/svg-renders/
+**/vendor-screenshots/
+**/vendor-profiles/
+*.png.bak
+**/screenshots-private/
+
+# ─── n8n watchdog / diagnostic dumps ───────────────────────────────────────
+ai-ops/bundles/
+docs/ai-ops/bundles/
+**/credential-state-nodes.json
+**/*.execution.json
+**/*.restore-payload.json
+**/workflow-after-save.json
+**/rollback-workflow.json
+
+# ─── OS / runtime ──────────────────────────────────────────────────────────
+*.pid
+*.sock
+.node_repl_history
+.python-history
+
+# ─── Misc ──────────────────────────────────────────────────────────────────
+*.tmp
+.tmp/
+.temp/
+*.orig
+.coverage
+coverage/
