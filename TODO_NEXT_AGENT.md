@@ -1,10 +1,31 @@
 # TODO — Next Agent
 
-The queued next-best actions, in priority order. Read [`AGENT_HANDOFF.md`](AGENT_HANDOFF.md) and [`LAUNCH_STATUS.md`](LAUNCH_STATUS.md) first.
+The queued next-best actions, in priority order. Read [`AGENT_HANDOFF.md`](AGENT_HANDOFF.md), [`LAUNCH_STATUS.md`](LAUNCH_STATUS.md), and [`DISPATCH_MOBILE_WORKFLOW.md`](DISPATCH_MOBILE_WORKFLOW.md) first.
+
+> **For Dispatch / mobile-driven sessions:** see [`DISPATCH_MOBILE_WORKFLOW.md`](DISPATCH_MOBILE_WORKFLOW.md) for the workflow, [`DISPATCH_TASK_QUEUE.md`](DISPATCH_TASK_QUEUE.md) for the structured task queue, and [`MOBILE_STATUS_SUMMARY.md`](MOBILE_STATUS_SUMMARY.md) for a phone-friendly status snapshot.
+
+> **Active workstream (2026-05-05):** WordPress V8 cutover. Inspection complete; plan delivered. Awaiting owner approvals via Dispatch. See `DISPATCH_TASK_QUEUE.md` Tasks 1–8.
 
 ---
 
-## Critical path (production launch)
+## Active queue (WordPress V8 cutover)
+
+The full task list is in `DISPATCH_TASK_QUEUE.md`. Quick view:
+
+| # | Task | Status | Owner approval |
+|---|---|---|---|
+| 1 | P1 Preparation Package | Ready | Preparation-only approval |
+| 2 | Homepage V8.6.4 Cutover | Pending | Per-page approval |
+| 3 | 6 Service Pages Cutover | Pending | Per-page or per-group |
+| 4 | 7 City Pages Publication | Pending | Per-page or per-group |
+| 5 | DeLand + Deltona Build | Pending | Build then publish (separate) |
+| 6 | Redirect Map Draft | Pending | Draft only; activation separate |
+| 7 | Quote Form Real-Phone UAT | Owner-only | Owner performs |
+| 8 | Final Cutover Package | Blocked | Final approval |
+
+---
+
+## Critical path (production launch — quote form V3.8b)
 
 These must happen in order. Each one blocks the next.
 
