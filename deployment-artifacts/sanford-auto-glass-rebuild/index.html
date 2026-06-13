@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanford Auto Glass | Mobile Windshield Replacement &amp; Repair | Proset Auto Glass</title>
+<meta name="description" content="Proset Auto Glass provides mobile windshield replacement, chip &amp; crack repair, door, back &amp; quarter glass, and ADAS recalibration support in Sanford, FL and nearby Central Florida. Insurance and out-of-pocket jobs accepted. Get a free quote.">
+<link rel="canonical" href="https://prosetautoglass.com/sanford-auto-glass/">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sanford Auto Glass | Mobile Windshield Replacement &amp; Repair | Proset Auto Glass">
+<meta property="og:description" content="Mobile windshield replacement, chip repair, door, back &amp; quarter glass, and ADAS recalibration support across Sanford, FL and Central Florida.">
+<meta property="og:url" content="https://prosetautoglass.com/sanford-auto-glass/">
+<meta property="og:site_name" content="Proset Auto Glass">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sanford Auto Glass | Mobile Windshield Replacement &amp; Repair | Proset Auto Glass">
+<meta name="twitter:description" content="Mobile windshield replacement, chip repair, door, back &amp; quarter glass, and ADAS recalibration support across Sanford, FL and Central Florida.">
+
+<!-- Fonts: Poppins (headings) + Figtree (body) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   Proset Auto Glass — Sanford Location Page (rebuild)
+   Palette: #0D0D0D black · #FFFFFF white · #F2C200 gold · #C8A000 gold-dark · #F5F4F0 soft
+   Headings: Poppins · Body: Figtree
+   ============================================================ */
+:root{
+  --black:#0D0D0D; --ink:#15161a; --white:#ffffff;
+  --gold:#F2C200; --gold-dk:#C8A000; --soft:#F5F4F0; --soft2:#efeee9;
+  --gray:#4b4f58; --gray-2:#6b7280; --line:#e7e6e1;
+  --maxw:1200px;
+  --shadow-sm:0 4px 14px rgba(13,13,13,.06);
+  --shadow:0 18px 50px rgba(13,13,13,.10);
+  --shadow-lg:0 30px 70px rgba(13,13,13,.16);
+  --radius:16px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--white);color:var(--ink);
+  font-family:'Figtree',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-size:17px;line-height:1.65;overflow-x:hidden;
+}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:'Poppins',sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+p{margin:0 0 1rem}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:'Poppins',sans-serif;font-weight:600;font-size:12.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--gold-dk);
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--gold);border-radius:2px;display:inline-block}
+.eyebrow.on-dark{color:var(--gold)}
+.section{padding:92px 0}
+.section--soft{background:var(--soft)}
+.section--dark{background:var(--black);color:#fff}
+.gold{color:var(--gold)}
+
+/* ---- Buttons ---- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  font-family:'Poppins',sans-serif;font-weight:700;font-size:15.5px;
+  padding:15px 28px;border-radius:10px;cursor:pointer;border:2px solid transparent;
+  transition:transform .15s ease, box-shadow .15s ease, background .15s ease, color .15s ease;
+  white-space:nowrap;
+}
+.btn svg{flex:0 0 auto}
+.btn-gold{background:var(--gold);color:var(--black);box-shadow:0 12px 30px rgba(242,194,0,.32)}
+.btn-gold:hover{background:var(--gold-dk);transform:translateY(-2px);box-shadow:0 16px 38px rgba(242,194,0,.42)}
+.btn-dark{background:var(--black);color:#fff}
+.btn-dark:hover{background:#000;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn-outline{background:transparent;color:var(--black);border-color:var(--black)}
+.btn-outline:hover{background:var(--black);color:#fff;transform:translateY(-2px)}
+
+/* ============================================================ TOP BAR */
+.topbar{background:#070707;color:rgba(255,255,255,.78);font-size:13px}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:42px;flex-wrap:wrap}
+.topbar a{color:var(--gold);font-weight:600}
+.topbar-left,.topbar-right{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.tb-item{display:inline-flex;align-items:center;gap:7px}
+.tb-item svg{width:14px;height:14px;color:var(--gold)}
+.tb-sep{opacity:.25}
+@media(max-width:860px){.topbar-right .tb-muted{display:none}}
+@media(max-width:560px){.topbar .wrap{justify-content:center}.topbar-left .tb-muted{display:none}}
+
+/* ============================================================ NAV */
+.nav{position:sticky;top:0;z-index:100;background:rgba(13,13,13,.96);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:74px;gap:20px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--gold);position:relative;
+  box-shadow:0 8px 22px rgba(242,194,0,.35);flex:0 0 auto;overflow:hidden}
+.brand-mark::before{content:"";position:absolute;inset:8px;border:2px solid var(--black);border-radius:3px}
+.brand-mark::after{content:"";position:absolute;left:50%;top:8px;bottom:8px;width:2px;background:var(--black);transform:translateX(-50%)}
+.brand-name{font-family:'Poppins',sans-serif;font-weight:800;font-size:21px;color:#fff;letter-spacing:.01em;line-height:1}
+.brand-name span{color:var(--gold)}
+.brand-sub{display:block;font-family:'Figtree';font-weight:500;font-size:10.5px;letter-spacing:.22em;
+  text-transform:uppercase;color:rgba(255,255,255,.55);margin-top:3px}
+.nav-links{display:flex;align-items:center;gap:30px;list-style:none;margin:0;padding:0}
+.nav-links a{color:rgba(255,255,255,.82);font-weight:600;font-size:15px;font-family:'Poppins',sans-serif;
+  position:relative;padding:6px 0;transition:color .15s}
+.nav-links a:hover{color:var(--gold)}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold);transition:width .2s}
+.nav-links a:hover::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:16px}
+.nav-phone{display:inline-flex;align-items:center;gap:8px;color:#fff;font-family:'Poppins';font-weight:700;font-size:15px}
+.nav-phone svg{width:17px;height:17px;color:var(--gold)}
+.nav-phone:hover{color:var(--gold)}
+.hamburger{display:none;background:transparent;border:0;cursor:pointer;padding:8px;flex:0 0 auto}
+.hamburger span{display:block;width:24px;height:2.4px;background:#fff;border-radius:2px;margin:5px 0;transition:.25s}
+.hamburger.open span:nth-child(1){transform:translateY(7.4px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7.4px) rotate(-45deg)}
+@media(max-width:1000px){
+  .nav-links,.nav-phone{display:none}
+  .hamburger{display:block}
+  .mobile-menu.open{display:block}
+  .nav-cta{gap:10px}
+}
+@media(max-width:620px){
+  /* quote CTA still available in the mobile dropdown + sticky bottom bar */
+  .nav-cta .btn-gold{display:none}
+  .nav .wrap{gap:12px}
+}
+.mobile-menu{display:none;background:#0a0a0a;border-bottom:1px solid rgba(255,255,255,.08);position:sticky;top:74px;z-index:99}
+.mobile-menu ul{list-style:none;margin:0;padding:10px 0}
+.mobile-menu a{display:block;padding:14px 24px;color:rgba(255,255,255,.85);font-family:'Poppins';font-weight:600;
+  border-bottom:1px solid rgba(255,255,255,.05)}
+.mobile-menu a:hover{color:var(--gold);background:rgba(255,255,255,.03)}
+.mobile-menu .mm-actions{padding:16px 24px 22px;display:flex;flex-direction:column;gap:12px}
+
+/* ============================================================ HERO */
+.hero{position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(105deg, rgba(7,7,7,.94) 0%, rgba(7,7,7,.86) 38%, rgba(13,13,13,.55) 70%, rgba(13,13,13,.30) 100%),
+    radial-gradient(1100px 520px at 88% -10%, rgba(242,194,0,.16), transparent 60%),
+    url('https://prosetautoglass.com/wp-content/uploads/2026/05/proset-van-hero-v3.jpg');
+  background-size:cover;background-position:center right;background-color:#0b0b0b;
+}
+.hero::after{content:"";position:absolute;inset:0;
+  background:radial-gradient(900px 400px at 12% 110%, rgba(242,194,0,.10), transparent 60%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;max-width:var(--maxw);margin:0 auto;padding:96px 24px 150px}
+.hero-eyebrow{margin-bottom:22px}
+.hero h1{font-weight:800;font-size:clamp(34px,5.4vw,62px);max-width:15ch;margin-bottom:22px}
+.hero h1 .ln{display:block}
+.hero-sub{font-size:clamp(16px,2vw,19px);color:rgba(255,255,255,.82);max-width:60ch;margin-bottom:30px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.hero-trust{display:flex;flex-wrap:wrap;gap:14px 30px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}
+.hero-trust .ht{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14.5px;color:rgba(255,255,255,.9)}
+.hero-trust .ht svg{width:18px;height:18px;color:var(--gold);flex:0 0 auto}
+@media(max-width:760px){.hero-inner{padding:64px 24px 130px}.hero-actions .btn{flex:1 1 auto}}
+
+/* ============================================================ SERVICE CARDS (overlap hero) */
+.svc-float{margin-top:-96px;position:relative;z-index:5;padding-bottom:0}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc-card{background:#fff;border-radius:var(--radius);padding:34px 28px 30px;box-shadow:var(--shadow);
+  border-top:4px solid var(--gold);transition:transform .18s ease, box-shadow .18s ease}
+.svc-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.svc-ico{width:58px;height:58px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;
+  margin-bottom:18px;box-shadow:0 10px 24px rgba(242,194,0,.30)}
+.svc-ico svg{width:28px;height:28px;color:var(--black)}
+.svc-card h3{font-size:21px;font-weight:700;margin-bottom:10px}
+.svc-card p{color:var(--gray);font-size:15.5px;margin:0}
+.svc-card .more{display:inline-flex;align-items:center;gap:7px;margin-top:16px;font-family:'Poppins';font-weight:700;
+  font-size:14px;color:var(--gold-dk)}
+.svc-card .more svg{width:15px;height:15px;transition:transform .15s}
+.svc-card:hover .more svg{transform:translateX(4px)}
+@media(max-width:880px){.svc-grid{grid-template-columns:1fr;gap:18px}.svc-float{margin-top:-80px}}
+
+/* ============================================================ ABOUT SPLIT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about-media{position:relative;border-radius:var(--radius);overflow:hidden;min-height:430px;
+  background:linear-gradient(160deg,#1a1b1f,#0d0d0d),
+    url('https://prosetautoglass.com/wp-content/uploads/2025/09/proset-auto-glass-technician.jpg');
+  background-size:cover;background-position:center;box-shadow:var(--shadow)}
+.about-checklist{position:absolute;left:24px;bottom:24px;right:24px;max-width:330px;
+  background:var(--gold);color:var(--black);border-radius:14px;padding:24px 24px 20px;box-shadow:var(--shadow-lg)}
+.about-checklist h4{font-size:16px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;margin-bottom:14px}
+.about-checklist ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
+.about-checklist li{display:flex;gap:11px;align-items:flex-start;font-weight:600;font-size:14.5px;line-height:1.4}
+.about-checklist li svg{width:20px;height:20px;flex:0 0 auto;margin-top:1px}
+.about-copy h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;margin:16px 0 18px}
+.about-copy p{color:var(--gray);font-size:16.5px}
+.about-copy .btn{margin-top:14px}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr;gap:34px}.about-media{min-height:360px}}
+
+/* ============================================================ TRUST STRIP */
+.trust-strip{background:var(--black);color:#fff;padding:46px 0}
+.trust-row{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;text-align:center}
+.trust-item{display:flex;flex-direction:column;align-items:center;gap:10px}
+.trust-item .tcirc{width:54px;height:54px;border-radius:50%;border:2px solid rgba(242,194,0,.4);
+  display:flex;align-items:center;justify-content:center;background:rgba(242,194,0,.06)}
+.trust-item .tcirc svg{width:24px;height:24px;color:var(--gold)}
+.trust-item b{font-family:'Poppins';font-weight:700;font-size:15px}
+.trust-item span{font-size:12.5px;color:rgba(255,255,255,.6)}
+@media(max-width:780px){.trust-row{grid-template-columns:repeat(2,1fr);gap:26px 16px}}
+@media(max-width:380px){.trust-row{grid-template-columns:1fr}}
+
+/* ============================================================ WHY CHOOSE / CORE VALUES */
+.values-head{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:end;margin-bottom:46px}
+.values-head h2{font-size:clamp(28px,3.8vw,44px);font-weight:800;max-width:16ch}
+.values-head p{color:var(--gray);margin:0}
+.values-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.value-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px;
+  position:relative;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease,border-color .18s}
+.value-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:transparent}
+.value-num{font-family:'Poppins';font-weight:900;font-size:46px;color:var(--gold);line-height:1;
+  display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.value-num .nbadge{width:46px;height:46px;border-radius:50%;background:rgba(242,194,0,.14);color:var(--gold-dk);
+  font-size:18px;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.value-card h3{font-size:20px;font-weight:700;margin-bottom:9px}
+.value-card p{color:var(--gray);font-size:15.5px;margin:0}
+.value-stat{grid-column:1 / -1;background:var(--black);color:#fff;border-radius:var(--radius);
+  padding:30px 36px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:4px}
+.value-stat b{font-family:'Poppins';font-weight:800;font-size:clamp(20px,2.4vw,26px)}
+.value-stat b .gold{color:var(--gold)}
+.value-stat span{color:rgba(255,255,255,.65);font-size:14.5px}
+@media(max-width:820px){.values-head{grid-template-columns:1fr;gap:14px}.values-grid{grid-template-columns:1fr}}
+
+/* ============================================================ SERVICES GRID */
+.svc8-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.svc8{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 24px;
+  transition:transform .16s ease,box-shadow .16s ease,border-color .16s;display:flex;flex-direction:column}
+.svc8:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
+.svc8 .s8ic{width:46px;height:46px;border-radius:12px;background:var(--soft);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.svc8 .s8ic svg{width:23px;height:23px;color:var(--gold-dk)}
+.svc8 h3{font-size:17.5px;font-weight:700;margin-bottom:8px}
+.svc8 p{color:var(--gray);font-size:14.5px;margin:0 0 16px}
+.svc8 .s8cta{margin-top:auto;font-family:'Poppins';font-weight:700;font-size:13.5px;color:var(--gold-dk);display:inline-flex;align-items:center;gap:6px}
+.svc8 .s8cta svg{width:14px;height:14px;transition:transform .15s}
+.svc8:hover .s8cta svg{transform:translateX(3px)}
+@media(max-width:980px){.svc8-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.svc8-grid{grid-template-columns:1fr}}
+
+/* ============================================================ LOCAL SEO */
+.local-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.local-copy h2{font-size:clamp(27px,3.6vw,40px);font-weight:800;margin:16px 0 16px}
+.local-copy p{color:rgba(255,255,255,.74);font-size:16px}
+.local-areas{display:flex;flex-wrap:wrap;gap:11px;margin-top:22px}
+.area-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.12);border-radius:40px;padding:9px 16px;font-size:14px;font-weight:600;color:rgba(255,255,255,.9)}
+.area-pill svg{width:13px;height:13px;color:var(--gold)}
+.local-card{background:linear-gradient(165deg,#161616,#0c0c0c);border:1px solid rgba(242,194,0,.18);
+  border-radius:var(--radius);padding:34px 32px}
+.local-card h3{font-size:20px;font-weight:700;margin-bottom:8px}
+.local-card h3 .gold{color:var(--gold)}
+.local-card p{color:rgba(255,255,255,.7);font-size:15px}
+.local-card .lc-row{display:flex;align-items:center;gap:12px;padding:14px 0;border-top:1px solid rgba(255,255,255,.08)}
+.local-card .lc-row svg{width:20px;height:20px;color:var(--gold);flex:0 0 auto}
+.local-card .lc-row span{font-size:14.5px;color:rgba(255,255,255,.85)}
+@media(max-width:880px){.local-grid{grid-template-columns:1fr;gap:32px}}
+
+/* ============================================================ INSURANCE / CASH */
+.pay-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.pay-card{border-radius:var(--radius);padding:38px 34px;position:relative;overflow:hidden}
+.pay-card h3{font-size:23px;font-weight:800;margin-bottom:6px;display:flex;align-items:center;gap:12px}
+.pay-card h3 .pc-ic{width:42px;height:42px;border-radius:11px;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.pay-ins{background:var(--black);color:#fff}
+.pay-ins .pc-ic{background:var(--gold)}.pay-ins .pc-ic svg{width:21px;height:21px;color:var(--black)}
+.pay-ins p{color:rgba(255,255,255,.74)}
+.pay-cash{background:var(--soft);border:1px solid var(--line)}
+.pay-cash .pc-ic{background:var(--black)}.pay-cash .pc-ic svg{width:21px;height:21px;color:var(--gold)}
+.pay-cash p{color:var(--gray)}
+.pay-card ul{list-style:none;margin:18px 0 22px;padding:0;display:flex;flex-direction:column;gap:12px}
+.pay-card li{display:flex;gap:11px;align-items:flex-start;font-size:15px}
+.pay-card li svg{width:19px;height:19px;flex:0 0 auto;margin-top:2px}
+.pay-ins li svg{color:var(--gold)}.pay-cash li svg{color:var(--gold-dk)}
+@media(max-width:820px){.pay-grid{grid-template-columns:1fr}}
+
+/* ============================================================ FAQ */
+.faq-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}
+.faq-intro h2{font-size:clamp(27px,3.6vw,42px);font-weight:800;margin:16px 0 14px}
+.faq-intro p{color:var(--gray)}
+.faq-intro .btn{margin-top:10px}
+.faq-list{display:flex;flex-direction:column;gap:14px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .15s,box-shadow .15s}
+.faq-item.open{border-color:var(--gold);box-shadow:var(--shadow-sm)}
+.faq-q{width:100%;text-align:left;background:none;border:0;cursor:pointer;padding:20px 22px;
+  font-family:'Poppins';font-weight:700;font-size:16.5px;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:16px}
+.faq-q .qmark{width:26px;height:26px;border-radius:50%;background:var(--soft);flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center;transition:.2s}
+.faq-item.open .qmark{background:var(--gold);transform:rotate(45deg)}
+.faq-q .qmark svg{width:14px;height:14px;color:var(--ink)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a .faq-a-in{padding:0 22px 20px;color:var(--gray);font-size:15.5px}
+@media(max-width:880px){.faq-grid{grid-template-columns:1fr;gap:26px}}
+
+/* ============================================================ FINAL CTA */
+.final-cta{position:relative;background:
+   linear-gradient(120deg,rgba(7,7,7,.97),rgba(13,13,13,.82)),
+   radial-gradient(700px 360px at 85% 20%,rgba(242,194,0,.18),transparent 60%);
+   background-color:#070707;color:#fff;text-align:center;overflow:hidden}
+.final-cta::before{content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 300px at 10% 100%,rgba(242,194,0,.10),transparent 60%)}
+.final-cta .wrap{position:relative;z-index:2;padding:84px 24px}
+.final-cta .eyebrow{justify-content:center;margin-bottom:18px}
+.final-cta h2{font-size:clamp(30px,4.4vw,52px);font-weight:800;max-width:18ch;margin:0 auto 16px}
+.final-cta p{color:rgba(255,255,255,.8);max-width:56ch;margin:0 auto 30px;font-size:17px}
+.final-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.final-actions .btn{min-width:200px}
+
+/* ============================================================ FOOTER */
+.footer{background:#070707;color:rgba(255,255,255,.7);padding:64px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:38px}
+.foot-grid h4{color:#fff;font-size:14px;text-transform:uppercase;letter-spacing:.14em;margin-bottom:18px;font-weight:700}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
+.foot-grid a{color:rgba(255,255,255,.66);font-size:14.5px}
+.foot-grid a:hover{color:var(--gold)}
+.foot-brand .brand{margin-bottom:16px}
+.foot-brand p{font-size:14.5px;color:rgba(255,255,255,.6);max-width:34ch}
+.foot-contact .fc-row{display:flex;gap:11px;align-items:flex-start;margin-bottom:13px;font-size:14.5px}
+.foot-contact .fc-row svg{width:17px;height:17px;color:var(--gold);flex:0 0 auto;margin-top:2px}
+.foot-contact a{color:#fff;font-weight:600}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:54px;padding:22px 0}
+.foot-bottom .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px;color:rgba(255,255,255,.5)}
+.foot-bottom a{color:rgba(255,255,255,.6)}.foot-bottom a:hover{color:var(--gold)}
+@media(max-width:900px){.foot-grid{grid-template-columns:1fr 1fr;gap:30px}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* ============================================================ MOBILE STICKY CALL BAR */
+.sticky-cta{display:none}
+@media(max-width:760px){
+  .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:120;
+    background:rgba(13,13,13,.97);backdrop-filter:blur(8px);border-top:1px solid rgba(255,255,255,.1);
+    padding:10px 12px;gap:10px}
+  .sticky-cta .btn{flex:1;padding:13px 10px;font-size:14.5px}
+  body{padding-bottom:68px}
+}
+
+@media (prefers-reduced-motion: reduce){
+  *{transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+</head>
+<body>
+
+<!-- ====================== 1. TOP BAR ====================== -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar-left">
+      <span class="tb-item">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
+        Mobile Auto Glass Service in Sanford, FL
+      </span>
+      <span class="tb-sep tb-muted">|</span>
+      <span class="tb-item tb-muted">Same-day or next-day service when glass is in stock</span>
+    </div>
+    <div class="topbar-right">
+      <span class="tb-item">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M6.5 3h3l1.5 5-2 1.5a13 13 0 0 0 5.5 5.5l1.5-2 5 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5a2 2 0 0 1 2-2z" fill="currentColor"/></svg>
+        Call or Text: <a href="tel:+14076532775">407-653-2775</a>
+      </span>
+      <span class="tb-sep tb-muted">|</span>
+      <span class="tb-item tb-muted">FDACS Licensed</span>
+    </div>
+  </div>
+</div>
+
+<!-- ====================== 2. NAV ====================== -->
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="https://prosetautoglass.com/" aria-label="Proset Auto Glass home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>
+        <span class="brand-name">Pro<span>set</span> Auto Glass</span>
+        <span class="brand-sub">Mobile · Sanford, FL</span>
+      </span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="https://prosetautoglass.com/">Home</a></li>
+      <li><a href="https://prosetautoglass.com/windshield-replacement/">Services</a></li>
+      <li><a href="#service-areas">Service Areas</a></li>
+      <li><a href="https://prosetautoglass.com/insurance-claims/">Insurance</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+14076532775">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M6.5 3h3l1.5 5-2 1.5a13 13 0 0 0 5.5 5.5l1.5-2 5 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5a2 2 0 0 1 2-2z" fill="currentColor"/></svg>
+        407-653-2775
+      </a>
+      <a class="btn btn-gold" href="https://prosetautoglass.com/quote-request-2/">Get a Free Quote</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="https://prosetautoglass.com/">Home</a></li>
+    <li><a href="https://prosetautoglass.com/windshield-replacement/">Services</a></li>
+    <li><a href="#service-areas">Service Areas</a></li>
+    <li><a href="https://prosetautoglass.com/insurance-claims/">Insurance</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <div class="mm-actions">
+    <a class="btn btn-gold" href="https://prosetautoglass.com/quote-request-2/">Get a Free Quote</a>
+    <a class="btn btn-ghost" href="tel:+14076532775">Call 407-653-2775</a>
+  </div>
+</div>
+
+<!-- ====================== 3. HERO ====================== -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow on-dark hero-eyebrow">Mobile Auto Glass in Sanford, FL</div>
+    <h1>
+      <span class="ln">Sanford Windshield</span>
+      <span class="ln">Replacement &amp;</span>
+      <span class="ln"><span class="gold">Auto Glass Repair</span></span>
+    </h1>
+    <p class="hero-sub">Proset Auto Glass provides mobile windshield replacement, chip repair, door glass, back glass, and ADAS recalibration support across Sanford and nearby Central Florida areas — we come to your home or work.</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="https://prosetautoglass.com/quote-request-2/">Get a Free Quote</a>
+      <a class="btn btn-ghost" href="tel:+14076532775">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6.5 3h3l1.5 5-2 1.5a13 13 0 0 0 5.5 5.5l1.5-2 5 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5a2 2 0 0 1 2-2z" fill="currentColor"/></svg>
+        Call Now
+      </a>
+    </div>
+    <div class="hero-trust">
+      <span class="ht"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Mobile service at home or work</span>
+      <span class="ht"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Cash &amp; insurance jobs accepted</span>
+      <span class="ht"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Fast scheduling when glass is available</span>
+    </div>
+  </div>
+</header>
+
+<!-- ====================== 4. THREE SERVICE CARDS ====================== -->
+<section class="svc-float">
+  <div class="wrap">
+    <div class="svc-grid">
+      <article class="svc-card">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7l2-3h12l2 3v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 7h16M12 4v13" stroke="currentColor" stroke-width="1.8"/></svg></div>
+        <h3>Windshield Replacement</h3>
+        <p>Mobile replacement for cracked, damaged, or unsafe windshields with proper prep, urethane, and safe drive-away guidance.</p>
+        <a class="more" href="https://prosetautoglass.com/windshield-replacement/">Learn more <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="svc-card">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <h3>Chip &amp; Crack Repair</h3>
+        <p>Quick structural repair for eligible chips and small cracks before they spread into a full replacement.</p>
+        <a class="more" href="https://prosetautoglass.com/windshield-repair/">Learn more <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="svc-card">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M12 6v12M3 12h18" stroke="currentColor" stroke-width="1.8"/></svg></div>
+        <h3>Door, Back &amp; Quarter Glass</h3>
+        <p>Side window, back glass, vent glass, and quarter glass replacement for most makes and models.</p>
+        <a class="more" href="https://prosetautoglass.com/door-glass-replacement/">Learn more <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== 5. ABOUT / LOCAL SERVICE ====================== -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-media" role="img" aria-label="Proset Auto Glass mobile technician performing a windshield service">
+        <div class="about-checklist">
+          <h4>Why Sanford Drivers Choose Us</h4>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Mobile service in Sanford</li>
+            <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Windshield, door &amp; back glass</li>
+            <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Insurance or out-of-pocket</li>
+            <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Recalibration guidance when required</li>
+          </ul>
+        </div>
+      </div>
+      <div class="about-copy">
+        <div class="eyebrow">About Proset Auto Glass</div>
+        <h2>Local Mobile Auto Glass Service Built Around Convenience.</h2>
+        <p>Proset Auto Glass helps Sanford drivers get damaged vehicle glass replaced without the hassle of visiting a shop. We come to your home, workplace, or approved service location and provide clear pricing, scheduling updates, and professional installation.</p>
+        <p>From a small chip on your daily commute to a full windshield or back glass replacement, our goal is a clean, careful job and a straightforward experience from quote to drive-away.</p>
+        <a class="btn btn-outline" href="https://prosetautoglass.com/quote-request-2/">Request a Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== 6. TRUST / CREDIBILITY ROW ====================== -->
+<div class="trust-strip">
+  <div class="wrap">
+    <div class="trust-row">
+      <div class="trust-item">
+        <span class="tcirc"><svg viewBox="0 0 24 24" fill="none"><path d="M3 16l2-7h11l3 4h2v3h-2a2.5 2.5 0 0 1-5 0H10a2.5 2.5 0 0 1-5 0H3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+        <b>Mobile Service</b><span>We come to you</span>
+      </div>
+      <div class="trust-item">
+        <span class="tcirc"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.7"/></svg></span>
+        <b>Sanford, FL Based</b><span>Local &amp; Central FL</span>
+      </div>
+      <div class="trust-item">
+        <span class="tcirc"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <b>Insurance Help</b><span>Paperwork support</span>
+      </div>
+      <div class="trust-item">
+        <span class="tcirc"><svg viewBox="0 0 24 24" fill="none"><path d="M14 4l6 6-9 9H5v-6l9-9z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M11 7l6 6" stroke="currentColor" stroke-width="1.7"/></svg></span>
+        <b>Workmanship Focused</b><span>Careful installs</span>
+      </div>
+      <div class="trust-item">
+        <span class="tcirc"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+        <b>ADAS Guidance</b><span>Recalibration support</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ====================== 7. WHY CHOOSE / CORE VALUES ====================== -->
+<section class="section section--soft">
+  <div class="wrap">
+    <div class="values-head">
+      <div>
+        <div class="eyebrow">Why Choose Us</div>
+        <h2 style="margin-top:14px">Our Core Values for Auto Glass Service.</h2>
+      </div>
+      <p>Every Sanford appointment is built around clear communication, convenient mobile scheduling, and a careful, safety-first installation.</p>
+    </div>
+    <div class="values-grid">
+      <article class="value-card">
+        <div class="value-num"><span class="nbadge">01</span></div>
+        <h3>Clear Pricing</h3>
+        <p>Know the cost before the work starts — we quote before we order glass, so there are no surprises.</p>
+      </article>
+      <article class="value-card">
+        <div class="value-num"><span class="nbadge">02</span></div>
+        <h3>Convenient Scheduling</h3>
+        <p>Mobile appointments at your home, job, or wherever your vehicle is parked.</p>
+      </article>
+      <article class="value-card">
+        <div class="value-num"><span class="nbadge">03</span></div>
+        <h3>Proper Installation</h3>
+        <p>Clean prep, correct materials, and clear safe drive-away instructions on every job.</p>
+      </article>
+      <article class="value-card">
+        <div class="value-num"><span class="nbadge">04</span></div>
+        <h3>Local Support</h3>
+        <p>A Sanford-based business serving drivers across Central Florida.</p>
+      </article>
+      <div class="value-stat">
+        <b>Mobile Auto Glass Service for <span class="gold">Sanford &amp; Central Florida</span></b>
+        <span>Windshields · Door &amp; back glass · Chip repair · ADAS support</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== 8. SERVICES GRID ====================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="values-head" style="margin-bottom:40px">
+      <div>
+        <div class="eyebrow">What We Handle</div>
+        <h2 style="margin-top:14px">Auto Glass Services in Sanford</h2>
+      </div>
+      <p>From a quick chip repair to full glass replacement and recalibration coordination — all mobile, all local.</p>
+    </div>
+    <div class="svc8-grid">
+      <article class="svc8">
+        <div class="s8ic"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7l2-3h12l2 3v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M4 7h16M12 4v13" stroke="currentColor" stroke-width="1.7"/></svg></div>
+        <h3>Windshield Replacement</h3>
+        <p>Full windshield replacement with proper urethane and safe drive-away time.</p>
+        <a class="s8cta" href="https://prosetautoglass.com/quote-request-2/">Get a quote <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="svc8">
+        <div class="s8ic"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+        <h3>Windshield Repair</h3>
+        <p>Chip and small-crack repair to stop the spread and save the glass when eligible.</p>
+        <a class="s8cta" href="https://prosetautoglass.com/quote-request-2/">Get a quote <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="svc8">
+        <div class="s8ic"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="14" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M4 12h16" stroke="currentColor" stroke-width="1.7"/></svg></div>
+        <h3>Back Glass Replacement</h3>
+        <p>Rear windshield replacement, including defroster-equipped back glass.</p>
+        <a class="s8cta" href="https://prosetautoglass.com/quote-request-2/">Get a quote <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="svc8">
+        <div class="s8ic"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M12 6v12" stroke="currentColor" stroke-width="1.7"/></svg></div>
+        <h3>Door Glass Replacement</h3>
+        <p>Side window replacement for most vehicles, including stuck or shattered glass.</p>
+        <a class="s8cta" href="https://prosetautoglass.com/quote-request-2/">Get a quote <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="svc8">
+        <div class="s8ic"><svg viewBox="0 0 24 24" fill="none"><path d="M4 16l4-10h8l4 10M4 16h16M4 16v2h16v-2" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
+        <h3>Quarter &amp; Vent Glass</h3>
+        <p>Quarter glass and vent window replacement for many makes and models.</p>
+        <a class="s8cta" href="https://prosetautoglass.com/quote-request-2/">Get a quote <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="svc8">
+        <div class="s8ic"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+        <h3>Window Regulator Service</h3>
+        <p>Help with windows that won't roll up or down alongside glass replacement.</p>
+        <a class="s8cta" href="https://prosetautoglass.com/quote-request-2/">Get a quote <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="svc8">
+        <div class="s8ic"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+        <h3>ADAS Recalibration</h3>
+        <p>Coordination of ADAS recalibration when your vehicle and new glass require it.</p>
+        <a class="s8cta" href="https://prosetautoglass.com/adas-windshield-recalibration/">Learn more <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="svc8">
+        <div class="s8ic"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Insurance Claim Assistance</h3>
+        <p>We help with comprehensive glass claims and the paperwork — you choose your shop.</p>
+        <a class="s8cta" href="https://prosetautoglass.com/insurance-claims/">Learn more <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== 9. LOCAL SEO ====================== -->
+<section class="section section--dark" id="service-areas">
+  <div class="wrap">
+    <div class="local-grid">
+      <div class="local-copy">
+        <div class="eyebrow on-dark">Service Area</div>
+        <h2>Auto Glass Service in Sanford and Nearby Areas</h2>
+        <p>Proset Auto Glass is based in Sanford, FL and provides mobile auto glass service to drivers across the surrounding Central Florida communities. Whether your windshield cracked on I-4, your back glass was damaged overnight, or your side window is stuck down, Proset Auto Glass can help you find the right replacement option and schedule mobile service.</p>
+        <div class="local-areas">
+          <span class="area-pill"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z" stroke="currentColor" stroke-width="2"/></svg> Sanford</span>
+          <span class="area-pill">Lake Mary</span>
+          <span class="area-pill">Longwood</span>
+          <span class="area-pill">Heathrow</span>
+          <span class="area-pill">Winter Springs</span>
+          <span class="area-pill">Deltona</span>
+          <span class="area-pill">DeBary</span>
+          <span class="area-pill">Orlando &amp; North Orlando</span>
+        </div>
+      </div>
+      <div class="local-card">
+        <h3>Mobile to <span class="gold">your location</span></h3>
+        <p>We bring the shop to you — at home, at work, or wherever your vehicle is parked in the service area.</p>
+        <div class="lc-row"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Home &amp; workplace appointments</span></div>
+        <div class="lc-row"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cash and insurance jobs accepted</span></div>
+        <div class="lc-row"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cleanup after broken-glass work</span></div>
+        <a class="btn btn-gold" href="https://prosetautoglass.com/quote-request-2/" style="margin-top:20px;width:100%">Check My Area</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== 10. INSURANCE / CASH ====================== -->
+<section class="section section--soft">
+  <div class="wrap">
+    <div class="values-head" style="margin-bottom:40px">
+      <div>
+        <div class="eyebrow">Payment Options</div>
+        <h2 style="margin-top:14px">Insurance or Out of Pocket</h2>
+      </div>
+      <p>However you're paying, we keep it simple and quote before we order your glass.</p>
+    </div>
+    <div class="pay-grid">
+      <article class="pay-card pay-ins">
+        <h3><span class="pc-ic"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Using Insurance?</h3>
+        <p>Many Florida comprehensive policyholders may have $0 out-of-pocket for windshield replacement, and you have the right to choose your own shop.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> We help with comprehensive glass claims</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Send us your info — we handle the paperwork</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Coverage varies — we confirm before scheduling</li>
+        </ul>
+        <a class="btn btn-gold" href="https://prosetautoglass.com/insurance-claims/">Insurance Details</a>
+      </article>
+      <article class="pay-card pay-cash">
+        <h3><span class="pc-ic"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg></span> Paying Out of Pocket?</h3>
+        <p>We give clear cash pricing up front, offer aftermarket options where available, and always quote before ordering your glass.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Clear, up-front cash pricing</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Aftermarket options where available</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Quote-before-ordering, no surprises</li>
+        </ul>
+        <a class="btn btn-outline" href="https://prosetautoglass.com/quote-request-2/">Get a Cash Quote</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== 11. FAQ ====================== -->
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="faq-grid">
+      <div class="faq-intro">
+        <div class="eyebrow">FAQ</div>
+        <h2>Sanford Auto Glass Questions</h2>
+        <p>Quick answers about mobile windshield replacement, repair, recalibration, insurance, and scheduling in Sanford. Still have a question? We're a call or text away.</p>
+        <a class="btn btn-dark" href="tel:+14076532775">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M6.5 3h3l1.5 5-2 1.5a13 13 0 0 0 5.5 5.5l1.5-2 5 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5a2 2 0 0 1 2-2z" fill="currentColor"/></svg>
+          Call 407-653-2775
+        </a>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">How much does windshield replacement cost in Sanford?<span class="qmark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></button>
+          <div class="faq-a"><div class="faq-a-in">Windshield pricing depends on your vehicle, the glass options available, and whether ADAS recalibration is required. We give you a clear quote before ordering any glass — just send your vehicle info and damage details for a fast quote.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do you come to my location?<span class="qmark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></button>
+          <div class="faq-a"><div class="faq-a-in">Yes. Proset Auto Glass is a mobile service — we come to your home, workplace, or another approved location across Sanford and nearby Central Florida areas.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How long does windshield replacement take?<span class="qmark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></button>
+          <div class="faq-a"><div class="faq-a-in">A typical windshield install takes about 1–2 hours without recalibration. If your vehicle needs ADAS recalibration, plan for additional time, which we'll explain when we schedule.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Can I drive right after replacement?<span class="qmark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></button>
+          <div class="faq-a"><div class="faq-a-in">Your vehicle needs a safe drive-away time for the urethane to set before driving. We'll give you clear instructions on the day of your appointment so the glass is safely bonded.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do I need recalibration?<span class="qmark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></button>
+          <div class="faq-a"><div class="faq-a-in">It depends on your vehicle. Many newer vehicles with driver-assist cameras require ADAS recalibration after a windshield replacement. We'll check your vehicle and coordinate recalibration when it's required — we don't casually skip it.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do you replace back glass and side windows?<span class="qmark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></button>
+          <div class="faq-a"><div class="faq-a-in">Yes. In addition to windshields, we replace back glass, door (side) glass, quarter glass, and vent glass for most makes and models.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do you help with insurance claims?<span class="qmark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></button>
+          <div class="faq-a"><div class="faq-a-in">Yes. We can help with comprehensive glass claims and the paperwork. Coverage varies by policy, and you have the right to choose your shop — just send us your insurance info and we'll guide you through it.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== 12. FINAL CTA ====================== -->
+<section class="final-cta">
+  <div class="wrap">
+    <div class="eyebrow on-dark">Get Started</div>
+    <h2>Need Auto Glass Service in Sanford?</h2>
+    <p>Send your vehicle info and damage details for a fast quote from Proset Auto Glass.</p>
+    <div class="final-actions">
+      <a class="btn btn-gold" href="https://prosetautoglass.com/quote-request-2/">Get a Free Quote</a>
+      <a class="btn btn-ghost" href="tel:+14076532775">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6.5 3h3l1.5 5-2 1.5a13 13 0 0 0 5.5 5.5l1.5-2 5 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5a2 2 0 0 1 2-2z" fill="currentColor"/></svg>
+        Call Now
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== FOOTER ====================== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="https://prosetautoglass.com/">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span><span class="brand-name">Pro<span>set</span> Auto Glass</span></span>
+        </a>
+        <p>Mobile auto glass service based in Sanford, FL — windshields, door &amp; back glass, chip repair, and ADAS recalibration support across Central Florida.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="https://prosetautoglass.com/windshield-replacement/">Windshield Replacement</a></li>
+          <li><a href="https://prosetautoglass.com/windshield-repair/">Windshield Repair</a></li>
+          <li><a href="https://prosetautoglass.com/door-glass-replacement/">Door Glass Replacement</a></li>
+          <li><a href="https://prosetautoglass.com/back-glass-replacement/">Back Glass Replacement</a></li>
+          <li><a href="https://prosetautoglass.com/adas-windshield-recalibration/">ADAS Recalibration</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="https://prosetautoglass.com/">Home</a></li>
+          <li><a href="#about">About Proset</a></li>
+          <li><a href="#service-areas">Service Areas</a></li>
+          <li><a href="https://prosetautoglass.com/insurance-claims/">Insurance Claims</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="https://prosetautoglass.com/quote-request-2/">Get a Free Quote</a></li>
+        </ul>
+      </div>
+      <div class="foot-contact">
+        <h4>Contact</h4>
+        <div class="fc-row"><svg viewBox="0 0 24 24" fill="none"><path d="M6.5 3h3l1.5 5-2 1.5a13 13 0 0 0 5.5 5.5l1.5-2 5 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5a2 2 0 0 1 2-2z" fill="currentColor"/></svg><span>Call or Text<br><a href="tel:+14076532775">407-653-2775</a></span></div>
+        <div class="fc-row"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="1.7"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.7"/></svg><span>Email<br><a href="mailto:prosetautoglassllc@gmail.com">prosetautoglassllc@gmail.com</a></span></div>
+        <div class="fc-row"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.7"/></svg><span>Mobile service · Sanford, FL<br>&amp; Central Florida</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <div class="wrap">
+      <span>© <span id="yr"></span> Proset Auto Glass. FDACS Licensed. All rights reserved.</span>
+      <span><a href="https://prosetautoglass.com/privacy-policy/">Privacy Policy</a> · <a href="https://prosetautoglass.com/terms/">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ====================== MOBILE STICKY CTA ====================== -->
+<div class="sticky-cta">
+  <a class="btn btn-ghost" href="tel:+14076532775" style="border-color:var(--gold);color:var(--gold)">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M6.5 3h3l1.5 5-2 1.5a13 13 0 0 0 5.5 5.5l1.5-2 5 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5a2 2 0 0 1 2-2z" fill="currentColor"/></svg>
+    Call
+  </a>
+  <a class="btn btn-gold" href="https://prosetautoglass.com/quote-request-2/">Get a Free Quote</a>
+</div>
+
+<!-- ====================== SCHEMA (JSON-LD) ====================== -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"AutoGlassShop",
+  "name":"Proset Auto Glass",
+  "image":"https://prosetautoglass.com/wp-content/uploads/2026/05/proset-van-hero-v3.jpg",
+  "url":"https://prosetautoglass.com/sanford-auto-glass/",
+  "telephone":"+1-407-653-2775",
+  "email":"prosetautoglassllc@gmail.com",
+  "priceRange":"$$",
+  "address":{"@type":"PostalAddress","addressLocality":"Sanford","addressRegion":"FL","addressCountry":"US"},
+  "areaServed":[
+    {"@type":"City","name":"Sanford"},
+    {"@type":"City","name":"Lake Mary"},
+    {"@type":"City","name":"Longwood"},
+    {"@type":"City","name":"Heathrow"},
+    {"@type":"City","name":"Winter Springs"},
+    {"@type":"City","name":"Deltona"},
+    {"@type":"City","name":"DeBary"},
+    {"@type":"City","name":"Orlando"}
+  ],
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile Windshield Replacement"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Windshield Chip & Crack Repair"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Back Glass Replacement"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Door & Quarter Glass Replacement"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"ADAS Recalibration Coordination"}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Service",
+  "serviceType":"Mobile Auto Glass & Windshield Replacement",
+  "provider":{"@type":"AutoGlassShop","name":"Proset Auto Glass","telephone":"+1-407-653-2775"},
+  "areaServed":{"@type":"City","name":"Sanford, FL"},
+  "url":"https://prosetautoglass.com/sanford-auto-glass/",
+  "description":"Mobile windshield replacement, chip and crack repair, door, back and quarter glass replacement, and ADAS recalibration support in Sanford, FL and nearby Central Florida."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"How much does windshield replacement cost in Sanford?","acceptedAnswer":{"@type":"Answer","text":"Windshield pricing depends on your vehicle, the glass options available, and whether ADAS recalibration is required. We give you a clear quote before ordering any glass — just send your vehicle info and damage details for a fast quote."}},
+    {"@type":"Question","name":"Do you come to my location?","acceptedAnswer":{"@type":"Answer","text":"Yes. Proset Auto Glass is a mobile service — we come to your home, workplace, or another approved location across Sanford and nearby Central Florida areas."}},
+    {"@type":"Question","name":"How long does windshield replacement take?","acceptedAnswer":{"@type":"Answer","text":"A typical windshield install takes about 1–2 hours without recalibration. If your vehicle needs ADAS recalibration, plan for additional time, which we'll explain when we schedule."}},
+    {"@type":"Question","name":"Can I drive right after replacement?","acceptedAnswer":{"@type":"Answer","text":"Your vehicle needs a safe drive-away time for the urethane to set before driving. We'll give you clear instructions on the day of your appointment so the glass is safely bonded."}},
+    {"@type":"Question","name":"Do I need recalibration?","acceptedAnswer":{"@type":"Answer","text":"It depends on your vehicle. Many newer vehicles with driver-assist cameras require ADAS recalibration after a windshield replacement. We check your vehicle and coordinate recalibration when it's required."}},
+    {"@type":"Question","name":"Do you replace back glass and side windows?","acceptedAnswer":{"@type":"Answer","text":"Yes. In addition to windshields, we replace back glass, door (side) glass, quarter glass, and vent glass for most makes and models."}},
+    {"@type":"Question","name":"Do you help with insurance claims?","acceptedAnswer":{"@type":"Answer","text":"Yes. We can help with comprehensive glass claims and the paperwork. Coverage varies by policy, and you have the right to choose your shop — just send us your insurance info and we'll guide you through it."}}
+  ]
+}
+</script>
+
+<!-- ====================== JS ====================== -->
+<script>
+(function(){
+  // Year
+  var yr=document.getElementById('yr'); if(yr){yr.textContent=new Date().getFullYear();}
+
+  // Mobile menu
+  var burger=document.getElementById('hamburger');
+  var menu=document.getElementById('mobileMenu');
+  if(burger&&menu){
+    burger.addEventListener('click',function(){
+      var open=menu.classList.toggle('open');
+      burger.classList.toggle('open',open);
+      burger.setAttribute('aria-expanded',open?'true':'false');
+    });
+    menu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        menu.classList.remove('open');burger.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    var ans=item.querySelector('.faq-a');
+    function setOpen(open){
+      item.classList.toggle('open',open);
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      ans.style.maxHeight=open?(ans.scrollHeight+'px'):'0px';
+    }
+    // init open item
+    if(item.classList.contains('open')){ans.style.maxHeight=ans.scrollHeight+'px';}
+    btn.addEventListener('click',function(){
+      var willOpen=!item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(o){
+        if(o!==item){o.classList.remove('open');o.querySelector('.faq-a').style.maxHeight='0px';o.querySelector('.faq-q').setAttribute('aria-expanded','false');}
+      });
+      setOpen(willOpen);
+    });
+  });
+})();
+</script>
+</body>
+</html>
